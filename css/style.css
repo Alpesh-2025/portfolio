@@ -174,7 +174,13 @@ svg.i { width: 18px; height: 18px; flex-shrink: 0; }
 .pulse { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; position: relative; }
 .pulse::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid #22c55e; animation: ping 1.8s infinite; }
 @keyframes ping { from { transform: scale(0.6); opacity: 1; } to { transform: scale(1.8); opacity: 0; } }
-.hero h1 { font-size: clamp(2.6rem, 5vw, 4.5rem); font-weight: 700; margin: 26px 0 24px; }
+.hero-id { margin-top: 26px; }
+.hero-name { font-family: "Sora", sans-serif; font-size: clamp(1.7rem, 3vw, 2.4rem); font-weight: 700; line-height: 1.15; letter-spacing: 0.01em; text-transform: uppercase; }
+.hero-tagline { margin-top: 8px; font-size: clamp(0.92rem, 1.2vw, 1.02rem); font-weight: 600; color: #5aa2f0; }
+:root[data-theme="light"] .hero-name { color: #0f2a6b; } :root[data-theme="light"] .hero-tagline { color: #1d6fc4; }
+@media (prefers-color-scheme: light) { :root:not([data-theme="dark"]) .hero-name { color: #0f2a6b; } :root:not([data-theme="dark"]) .hero-tagline { color: #1d6fc4; } }
+.hero h1 { font-size: clamp(2.4rem, 4vw, 3.6rem); font-weight: 700; margin: 22px 0 20px; }
+@media (max-width: 980px) { .hero-grid > * { min-width: 0; } } /* stop the code card from stretching the page on phones */
 .hero h1 .line { display: block; }
 .hero .intro { font-size: 1.12rem; color: var(--muted); max-width: 540px; }
 .rotator { margin-top: 18px; font-size: 0.98rem; color: var(--muted); }

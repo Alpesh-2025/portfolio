@@ -80,6 +80,7 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           ${P.available ? `<span class="badge" data-intro><span class="pulse"></span>Open to opportunities · ${esc(P.location)}</span>` : ""}
+          <div class="hero-id" data-intro><div class="hero-name">${esc(P.name)}</div>${P.tagline ? `<div class="hero-tagline">${esc(P.tagline)}</div>` : ""}</div>
           <h1>${P.headline.map((l, i) => `<span class="line ${i === P.headline.length - 1 ? "grad-text" : ""}">${esc(l)}</span>`).join("")}</h1>
           <p class="intro" data-intro>${esc(P.intro)}</p>
           <p class="rotator mono" data-intro>&gt; focused on <span class="word" id="rotWord">${esc(P.rotatingRoles[0])}</span><span class="caret"></span></p>
@@ -135,12 +136,13 @@
     </div>`;
 
   const renderSkills = (n) => {
-    const max = Math.max(...D.skills.map((s) => s.items.length));
+    const sizes = D.skills.map((s) => s.items.length);
+    const widest = sizes.indexOf(Math.max(...sizes)); // first largest group gets the double-width card
     return `
     ${secHead(n, "Skills", "My technical toolkit")}
     <div class="skills-grid" data-stagger>
-      ${D.skills.map((s) => `
-        <div class="card skill-card ${s.items.length === max ? "wide" : ""}" data-tilt>
+      ${D.skills.map((s, i) => `
+        <div class="card skill-card ${i === widest ? "wide" : ""}" data-tilt>
           <header><span class="icon-tile">${icon(s.icon)}</span><span class="count mono">${pad(s.items.length)} items</span></header>
           <h3>${esc(s.category)}</h3>
           ${chips(s.items)}

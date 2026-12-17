@@ -10,11 +10,12 @@ window.PORTFOLIO = {
   profile: {
     name: "Alpesh Gaykar",
     shortName: "Alpesh",
-    role: "AI & Data Science Engineer",
+    role: "AI & Data Science Graduate",
+    tagline: "AI & Data Science Graduate | Machine Learning & Computer Vision", // shown under your name in the hero
     location: "Mumbai, India",
     email: "ai.alpeshgaykar@gmail.com",
     phone: "+91 96041 77511",
-    linkedin: "https://linkedin.com/in/alpeshgaykar",
+    linkedin: "https://www.linkedin.com/in/alpesh-gaykar",
     github: "https://github.com/Alpesh-2025",
     resume: "",            // e.g. "assets/Alpesh_Gaykar_Resume.pdf"
     available: true,       // shows the "open to opportunities" badge
@@ -45,16 +46,16 @@ window.PORTFOLIO = {
   extraStats: [],
 
   skills: [
-    { category: "ML & AI", icon: "brain",
-      items: ["TensorFlow", "Scikit-learn", "Keras", "Pandas", "NumPy", "OpenCV", "NLP", "GANs", "Generative AI", "LLMs", "Prompt Engineering"] },
-    { category: "Languages", icon: "code",
-      items: ["Python", "SQL", "R", "C", "C++", "HTML", "CSS", "JavaScript"] },
+    { category: "ML / AI", icon: "brain",
+      items: ["Machine Learning", "Deep Learning", "Computer Vision", "NLP", "Generative AI", "LLMs", "CNN", "RNN", "LSTM", "GANs", "Image Classification", "Object Detection"] },
+    { category: "Frameworks & Libraries", icon: "sparkles",
+      items: ["PyTorch", "TensorFlow", "Keras", "Scikit-learn", "OpenCV", "YOLO", "NLTK", "Streamlit", "Flask"] },
+    { category: "Data & Visualization", icon: "chart",
+      items: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly", "Data Processing", "Data Visualization", "Data Annotation", "EDA", "Feature Engineering", "Model Evaluation", "TF-IDF"] },
+    { category: "Programming & Web", icon: "code",
+      items: ["Python", "SQL", "Data Structures", "JavaScript", "HTML", "CSS"] },
     { category: "Tools", icon: "tool",
-      items: ["Power BI", "MS Excel", "Jupyter", "Google Colab", "Git", "GitHub", "VS Code", "Linux"] },
-    { category: "Concepts", icon: "chart",
-      items: ["EDA", "Feature Engineering", "Data Wrangling", "REST APIs", "Model Evaluation"] },
-    { category: "Databases", icon: "database",
-      items: ["MySQL"] },
+      items: ["Git", "GitHub", "Jupyter Notebook", "Google Colab", "VS Code", "MySQL", "Power BI", "Excel"] },
   ],
 
   projects: [
@@ -103,7 +104,14 @@ window.PORTFOLIO = {
 
   // Add internships / jobs here later — the section appears automatically.
   experience: [
-    // { title: "ML Intern", org: "Company", period: "Jun 2025 — Aug 2025", description: "...", tags: ["Python"] },
+    {
+      title: "Full Stack Developer Intern",
+      org: "Indara Technologies Pvt. Ltd., Mumbai",
+      period: "Oct 2026 — Jan 2027",
+      description:
+        "Prototyping, training and evaluating lightweight computer vision models, and reviewing prediction errors to find where accuracy can improve. Also labelling and grading training images, building web pages and interfaces, and manually testing projects.",
+      tags: ["Computer Vision", "Machine Learning", "Data Annotation", "Web Development", "Testing"],
+    },
   ],
 
   education: [
